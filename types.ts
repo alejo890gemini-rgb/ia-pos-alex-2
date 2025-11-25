@@ -322,10 +322,6 @@ export interface MenuEngineeringItem {
     marginPercent: number;
 }
 
-export interface ReportData {
-    // Define structure based on usage if needed
-}
-
 // UI Types
 export type ToastType = 'success' | 'error' | 'info';
 
